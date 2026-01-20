@@ -1,0 +1,270 @@
+html{
+    font-size: 62.5%;
+
+}
+
+:root{
+    --primary-color: #3498db;
+    --secondary-color: #1ecc71;
+    --secondary-color-light: #2eccf0;
+    --secondary-color-dark: #19ad61;
+}
+body{
+    display: flex;
+    margin:0;
+    color: #373737;
+    background-color: #3498db;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    line-height: 1.7;
+    background-image: url(../imagens/bg-unsplash.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:fixed;
+
+
+}
+h1{
+    font-size: 4rem;
+    color:#7b7b7b;
+    margin-top: 2rem;
+    margin-bottom:3rem;
+
+
+}h2,h3,h4,h5,h6{
+    color:#555555;
+    margin:0;
+}
+h2{
+    margin-top: 1rem;
+
+}
+.nightlight{
+    border-left: 1px solid var(--primary-color);
+    font-size: 1.1em;
+    margin-bottom: 2.2rem;
+    
+
+}
+article{
+    
+    padding: 1em 0;
+    
+     
+
+}
+section{
+    margin-bottom: 2rem;
+}
+.underline{
+    text-decoration: red wavy underline;
+
+}
+.main-header{
+    flex: 0  0 26rem;
+    background-color: rgba(49,51,59,.8);
+  
+
+
+   
+
+}
+.main{
+    flex:1 0;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2rem 4rem;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px; /* Adiciona bordas arredondadas */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15); /* Adiciona uma sombra suave */
+}
+a {
+    color: inherit ;
+}
+.main,
+.main-header{
+    font-size: 1.6rem;
+
+
+}
+.perfil-img{
+  max-width: 50%;
+
+
+}
+.main-nav{
+    text-align: right;
+    padding:6.5rem 2.4rem 2.4rem;
+      position:sticky;
+    top:0;
+    left:0;
+    
+}
+.main-nav ul{
+    padding: 0;
+    list-style: none;
+
+}
+.main-nav  ul a{
+    display:block;
+    padding:1.2rem 0;
+    text-decoration: none;
+    transition: padding-right .2s, background-color .4s;
+    background-color: transparent;
+}
+.main-nav ul:hover,
+.main-nav ul a:focus{
+    background-color: #444856;
+    flex: 1 0;
+}
+a{
+    color:inherit;
+}
+.main-nav ul li a:hover{
+    background-color: var(--secondary-color-light);
+    padding-right: 2rem;
+}
+.main-nav li{
+    border-bottom: 1px solid #7b7b7b;
+    padding: .5em  1em  1em; 
+}
+.card{
+    max-width: 140px;
+    background-color: var(--secondary-color);
+    padding: 0;
+}
+.card_content p, .card_title{
+    padding: 1em;
+    margin:0;
+}
+.card_title{
+    font-size: 1.75em;
+    margin-bottom: .5em;
+}
+.card img{
+    max-width: 100%;
+}
+.row{
+    display:flex;
+    gap:3rem;
+    padding-top:1.5rem;
+    justify-content: space-between;
+
+    }
+.row .row{
+    padding-top: 0;
+
+}
+.row > *{
+    flex:1  0 0%;
+}
+.alternate{
+    list-style-type: none;
+     padding-left: 0;
+}
+.alternate li{
+    border-bottom: 2px solid inherit;
+    padding: 0;
+}
+.alternate li:not(:last-child){
+    border-bottom: 2px solid;
+}
+.romam{
+    list-style-type:upper-roman;
+}
+.list-emoji{
+    list-style-type:"\1f642";
+     
+
+}
+input[type="text"]
+
+input,
+ label,
+   textarea,
+   select{
+    display: inline-block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input[type="radio"]{
+     width: auto;
+   }
+   input, textarea, select{
+    background-color: #ccc;
+    padding:1.2rem;
+    border-radius: 5px;
+    margin-bottom:1.6rem;
+    border:0;
+
+   }
+   input[type="radio"]
+   input[type="checkbox"]
+   {
+    width: auto;
+    
+   }
+
+.btn{
+    background-color: var(--secondary-color);
+    border: 2px solid var(--secondary-color-dark);
+    color:white;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.btn:hover, .btn:focus{
+    background-color: var(--secondary-color-dark);
+ 
+
+
+}
+.table{
+    width: 100%;
+    border-collapse: collapse;
+
+}
+.table td:last-child, 
+.table th:last-child{
+    text-align: right;
+}
+
+.table td,
+.table th{
+    border-bottom: 2px solid var(--secondary-color-dark);
+    padding: 1.6em;
+}
+.table th {
+       
+         font-size: 1.6rem;
+
+}
+.table:not(.table-alternate) td,
+.table:not(.table-alternate) th{
+    border-bottom: 2px solid var(--secondary-color-dark);
+
+}
+.table-alternate tbody tr:nth-child(odd){ 
+    background-color: var(--secondary-color);
+}
+.table-verticalLines td:not(:last-child),
+.table-verticalLines th:not(:last-child){
+    border-right: 1px solid var(--secondary-color-dark);
+    
+}
+
+/* Estilos para ícones (movidos dos arquivos HTML para consistência) */
+.svg-test {
+    fill: green;
+}
+
+.fa-brands {
+    font-size: 4rem;
+    color: var(--primary-color);
+}
+
+.icon {
+    width: 4rem;
+    height: 4rem;
+    fill: var(--primary-color);
+}

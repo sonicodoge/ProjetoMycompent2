@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto my components</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    
+</head>
+<body>
+    <header class="main-header">
+       <nav class="main-nav">
+        <a href="#">
+            <img src="imagens/perfil.png" alt="joao gomes" class="perfil-img">
+        </a>
+        <ul>
+            <li>
+            <a href="index.html">home</a>
+            <a href="tipografia.html">tipografi a</a>
+            <a href="card.html">cards</a>
+            <a href="lista.html">lista</a>
+            <a href="botoes.html">botoes</a>
+            <a href="tabela.html">tabela</a>
+            </li>
+
+
+        </ul>
+       </nav>
+    </header>
+        <h1>My Components</h1>
+ <section>
+    <h2>Enre em contato</h2>
+    <div class="row">
+        <form action="">
+        <div class="row">
+            <div>
+                <label for="nome">nome</label>
+                <input type="text" name="nome" id="nome" placeholder="nome completo">
+
+
+            </div>
+            <div>
+                <label for="email">email</label>
+                <input type="email" name="email" id="email" placeholder="email" autocomplete="off">
+
+            </div>
+           <label for="mensagem">Digite sua mensagem</label>
+           <textarea name="mensagem" id="mensagem"  rows="6">
+           </textarea>            <address>
+<p><b>Cidade</b>: Soláris</p>
+<p><b>Estado</b>: Luminária</p>
+<P>Bairro</b> Vila Aurora</P>
+<P><b>Rua</b> Rua das Estrelas, 42</P>
+<p><b>cep</b>: 12345-678</p>
+<p>email@email.com</p>
+
+
+            </address>
+        
+    </div>
+ </section>
+ <section>
+    <h2>quiz</h2>
+  
+    <form action="" class="form-quizz">
+        <label for="tecnologia">Qual é a sua linguagem favorita?</label>
+        <select name="tecnologia" id="tecnologia">
+            <option value="null">Selecione</option>
+            <option value="css">CSS</option>
+            <option value="js">JS</option>
+            <option value="php">PHP</option>
+        
+        </select>
+        <label>Baixa prioridade <input type="radio" name="Prioridade"  value="baixa"> </label>
+        <label>Baixa prioridade <input type="radio" name="Prioridade"  value="média"> </label>
+        <label>Baixa prioridade <input type="radio" name="Prioridade"  value="alta"> </label>
+        <label><input type="checkbox" name="copy" value="true"> Enviar me uma copia </label>
+        <label><input type="checkbox" name="humano" value="true"> Sou um humano </label>
+      <div class="row">
+        <input type="reset"  value="Limpar">
+        <input type="reset"  value="Enviar" class="btn btn-stroke">
+
+
+
+      </div>
+      
+  </form>
+ </section>
+    </main>  
+</body>
+</html>
